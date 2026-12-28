@@ -53,6 +53,27 @@
   },
   {
    "active": true,
+   "benefit": "Use code NEWYEAR at checkout on chipotle.com or in the Chipotle app and the delivery fee drops to $0 on orders of $10 or more.",
+   "checked": "2026-12-28",
+   "chip": {
+    "class": "status-ending",
+    "text": "Live now \u2014 ends Thu Dec 31"
+   },
+   "code": "NEWYEAR",
+   "cta": {
+    "href": "#how-to-redeem",
+    "text": "How to redeem a code"
+   },
+   "headline": "$0 Delivery Fee \u2014 Code NEWYEAR (Through Dec 31)",
+   "id": "newyear-2026",
+   "kind": "code",
+   "source_label": "chipotle.com/zero-dollar-delivery",
+   "source_url": "https://www.chipotle.com/zero-dollar-delivery",
+   "tag": "Official code \u00b7 Delivery",
+   "terms": "Dec 26\u201331, 2026 \u00b7 $10 min USD ($12 CAD), tax/fees excl. \u00b7 chipotle.com/app only \u00b7 participating US + Canada locations \u00b7 not catering or third-party delivery"
+  },
+  {
+   "active": true,
    "benefit": "Join Chipotle Rewards (free) and get free chips & guac on your first order of $5 or more.",
    "checked": "2026-12-28",
    "cta": {
